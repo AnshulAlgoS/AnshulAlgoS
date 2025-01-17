@@ -1,5 +1,10 @@
-## Hi there 👋
-
+👋 ## Hello, I'm Anshul Saxena!
+🎓 First-year college student | 📌 Exploring AI/ML & Blockchain  
+💻 Learning Java & Python | 🚀 DSA Enthusiast  
+## 🎯 Goals  
+📌 Machine Learning with Python  
+📌 Smart Contracts & Blockchain Basics  
+📌 Competitive Programming  
 <!--
 **AnshulAlgoS/AnshulAlgoS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
